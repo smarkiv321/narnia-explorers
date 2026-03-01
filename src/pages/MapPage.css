@@ -1,0 +1,118 @@
+.map-page {
+  position: relative;
+  height: calc(100vh - 56px);
+  width: 100%;
+}
+
+.map-filters {
+  position: absolute;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 999;
+  display: flex;
+  gap: 8px;
+  background: rgba(10,10,10,0.85);
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid #2a2a2a;
+  backdrop-filter: blur(8px);
+}
+
+.filter-pill {
+  background: transparent;
+  color: #888;
+  border: 1px solid #333;
+  border-radius: 999px;
+  padding: 5px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s;
+  letter-spacing: 0.5px;
+}
+
+.filter-pill:hover {
+  color: #ccc;
+  border-color: #555;
+}
+
+.map-legend {
+  position: absolute;
+  bottom: 24px;
+  right: 16px;
+  z-index: 999;
+  background: rgba(10,10,10,0.8);
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  padding: 6px 12px;
+  font-size: 11px;
+  color: #666;
+}
+
+.legend-ghost {
+  color: #a855f7;
+}
+
+/* Leaflet popup dark theme */
+.narnia-popup .leaflet-popup-content-wrapper {
+  background: #111;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.6);
+  color: #fff;
+}
+
+.narnia-popup .leaflet-popup-tip {
+  background: #111;
+}
+
+.popup-content {
+  min-width: 200px;
+}
+
+.popup-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.popup-category {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #666;
+  font-weight: 600;
+}
+
+.popup-name {
+  font-weight: 700;
+  font-size: 14px;
+  color: #fff;
+  margin-bottom: 6px;
+}
+
+.popup-desc {
+  font-size: 12px;
+  color: #888;
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+
+.popup-btn {
+  background: #a855f7;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 6px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  transition: background 0.2s;
+}
+
+.popup-btn:hover {
+  background: #9333ea;
+}
